@@ -1,6 +1,6 @@
 [tools]
 node = "26.15.1"
-"npm:markdownlint-cli2" = "0.24.2"
+"npm:markdownlint-cli2" = "0.25.0"
 "aqua:zizmorcore/zizmor" = "1.33.1"
 "aqua:taiki-e/cargo-llvm-cov" = "0.9.4"
 
