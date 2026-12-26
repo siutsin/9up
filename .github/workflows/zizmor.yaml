@@ -26,9 +26,8 @@ jobs:
           persist-credentials: false
 
       - name: Setup mise
-        uses: jdx/mise-action@409a78585f16b1cb5a75497118d8054c35839b01 # v5.6.2
+        uses: siutsin/actions/setup-mise@3e28fe5bcc4dee7f8c1f885f2644113b968c03e21ccd9b69c86c2534572d6c5a # setup-mise/v1.1.0
         with:
-          cache: false
           install_args: "aqua:zizmorcore/zizmor"
 
       - name: Run zizmor
