@@ -1187,13 +1187,14 @@ fn update_out_of_order_completion_keeps_the_output() {
     let control_latch = Latch::new();
     let control_sys = LatchSys::new(&control_latch, LatchMode::Update, false);
     let control_writer = TestWriter::new();
-    run_update(
+    let code = run_update(
         control_sys,
         dir.path(),
         &one_path(&base),
         control_writer.clone(),
     )
     .unwrap();
+    assert_eq!(code, ExitCode::SUCCESS);
     assert_eq!(writer.text(), control_writer.text());
 }
 
@@ -1229,7 +1230,8 @@ fn exec_out_of_order_completion_keeps_the_output() {
         out: &mut out,
     };
     let paths = vec![base.display().to_string()];
-    exec(&mut app, &paths, 3, 8, &["ls".to_owned()]).unwrap();
+    let code = exec(&mut app, &paths, 3, 8, &["ls".to_owned()]).unwrap();
+    assert_eq!(code, ExitCode::SUCCESS);
     assert_eq!(writer.text(), control_writer.text());
     let text = writer.text();
     assert!(
