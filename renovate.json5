@@ -14,6 +14,11 @@
   lockFileMaintenance: { enabled: true },
   packageRules: [
     {
+      // Each action has its own tags, such as setup-mise/v1.0.0.
+      matchPackageNames: ['siutsin/actions'],
+      versioning: 'regex:^(?<compatibility>.+)/v(?<major>\\d+)\\.(?<minor>\\d+)\\.(?<patch>\\d+)$',
+    },
+    {
       description: 'Test Cargo updates weekly instead of opening PRs',
       matchManagers: [
         'cargo',

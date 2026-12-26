@@ -5,8 +5,6 @@ on:
     branches:
       - master
   pull_request:
-    branches:
-      - master
 
 permissions:
   contents: read
@@ -54,9 +52,8 @@ jobs:
         uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2
 
       - name: Setup mise
-        uses: jdx/mise-action@409a78585f16b1cb5a75497118d8054c35839b01 # v5.6.2
+        uses: siutsin/actions/setup-mise@c9835afcb5408558075a38acfb0900dfa5f522d990681e7d384871f29801e036 # setup-mise/v1.0.0
         with:
-          cache: false
           install_args: "aqua:taiki-e/cargo-llvm-cov"
 
       - name: Check the coverage
@@ -72,9 +69,8 @@ jobs:
           persist-credentials: false
 
       - name: Setup mise
-        uses: jdx/mise-action@409a78585f16b1cb5a75497118d8054c35839b01 # v5.6.2
+        uses: siutsin/actions/setup-mise@c9835afcb5408558075a38acfb0900dfa5f522d990681e7d384871f29801e036 # setup-mise/v1.0.0
         with:
-          cache: false
           install_args: "aqua:axodotdev/cargo-dist@0.33.1"
 
       - name: Generate the formula and add its test block
@@ -116,9 +112,8 @@ jobs:
         run: rustup toolchain install nightly --component llvm-tools
 
       - name: Setup mise
-        uses: jdx/mise-action@409a78585f16b1cb5a75497118d8054c35839b01 # v5.6.2
+        uses: siutsin/actions/setup-mise@c9835afcb5408558075a38acfb0900dfa5f522d990681e7d384871f29801e036 # setup-mise/v1.0.0
         with:
-          cache: false
           install_args: "aqua:taiki-e/cargo-llvm-cov"
 
       - name: Report the branch coverage
