@@ -52,7 +52,7 @@ jobs:
         uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2
 
       - name: Setup mise
-        uses: siutsin/actions/setup-mise@c9835afcb5408558075a38acfb0900dfa5f522d990681e7d384871f29801e036 # setup-mise/v1.0.0
+        uses: siutsin/actions/setup-mise@3e28fe5bcc4dee7f8c1f885f2644113b968c03e21ccd9b69c86c2534572d6c5a # setup-mise/v1.1.0
         with:
           install_args: "aqua:taiki-e/cargo-llvm-cov"
 
@@ -69,7 +69,7 @@ jobs:
           persist-credentials: false
 
       - name: Setup mise
-        uses: siutsin/actions/setup-mise@c9835afcb5408558075a38acfb0900dfa5f522d990681e7d384871f29801e036 # setup-mise/v1.0.0
+        uses: siutsin/actions/setup-mise@3e28fe5bcc4dee7f8c1f885f2644113b968c03e21ccd9b69c86c2534572d6c5a # setup-mise/v1.1.0
         with:
           install_args: "aqua:axodotdev/cargo-dist@0.33.1"
 
@@ -112,7 +112,7 @@ jobs:
         run: rustup toolchain install nightly --component llvm-tools
 
       - name: Setup mise
-        uses: siutsin/actions/setup-mise@c9835afcb5408558075a38acfb0900dfa5f522d990681e7d384871f29801e036 # setup-mise/v1.0.0
+        uses: siutsin/actions/setup-mise@3e28fe5bcc4dee7f8c1f885f2644113b968c03e21ccd9b69c86c2534572d6c5a # setup-mise/v1.1.0
         with:
           install_args: "aqua:taiki-e/cargo-llvm-cov"
 
