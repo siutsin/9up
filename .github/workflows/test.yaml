@@ -30,9 +30,6 @@ jobs:
       - name: Install the toolchain
         run: rustup toolchain install
 
-      - name: Cache the build
-        uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2
-
       - name: Run the tests
         run: cargo test --locked
 
@@ -47,9 +44,6 @@ jobs:
 
       - name: Install the toolchain
         run: rustup toolchain install
-
-      - name: Cache the build
-        uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2
 
       - name: Setup mise
         uses: siutsin/actions/setup-mise@3e28fe5bcc4dee7f8c1f885f2644113b968c03e21ccd9b69c86c2534572d6c5a # setup-mise/v1.1.0
