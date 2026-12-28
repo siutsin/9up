@@ -29,6 +29,6 @@ jobs:
             export PATH="$HOME/.cargo/bin:$PATH"
             rustup toolchain install
             cargo install cargo-edit --version 0.13.14 --locked
-            cargo upgrade --pinned allow --incompatible allow
+            cargo upgrade --pinned allow --incompatible allow --recursive false
             cargo update
             cargo test --locked
