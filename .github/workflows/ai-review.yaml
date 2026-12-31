@@ -15,7 +15,7 @@ concurrency:
 permissions: {}
 
 jobs:
-  claude-status:
+  ai-review:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     permissions:
